@@ -1,0 +1,1 @@
+Before starting from scratch, check the extensive exploratory code in the Scripting project (private disk repo)
