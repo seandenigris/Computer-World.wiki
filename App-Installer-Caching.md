@@ -1,0 +1,1 @@
+Is it worth it to save these files? If so, where? Do they need to be immediately/always accessible via e.g. Dropbox (the current system, but may be overkill; also currently in main/Applications folder - is that the right place?)? On a backup drive "just in case"?
