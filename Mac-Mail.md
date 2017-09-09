@@ -7,4 +7,8 @@ For whatever reason, Apple has made it nearly impossible to create and manage ni
 CwMacMail new signatures
 
 ### Parse HTML signature into XML
-`CwMacMailSignature xmlContents`
+In the Playground, "Do It and Go": `CwMacMailSignature xmlContents`
+
+Now, you can enjoy a nice domain model view of your signature!
+
+[[images/Signature XML in GT.jpeg | height = 300px ]]
